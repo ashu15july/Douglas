@@ -1,0 +1,41 @@
+{
+    "country": "DE",
+    "locale": "de-DE",
+    "baseUrl": "https://www.douglas.de/de",
+    "navigation": {
+      "parfum": "Parfum",
+      "expectedHeadline": "Parfüm & Düfte"
+    },
+    "translations": {
+      "cookie": {
+        "acceptAll": "Alle akzeptieren"
+      }
+    },
+    "filters": {
+      "aktionen": {
+        "sale": "Sale",
+        "neu": "NEU",
+        "limitiert": "Limitiert"
+      },
+      "Produktart": [
+        "Eau de Parfum",
+        "Eau de Toilette",
+        "Parfum",
+        "Duftset"
+      ],
+      "Marke": [
+        "19-69",
+        "4711",
+        "4711 Acqua Colonia",
+        "A-DERMA"
+      ],
+      "Geschenk für": [
+        "Valentinstag",
+        "Geburtstag",
+        "Dankeschön",
+        "Jahrestag"
+      ]
+    },
+    "timezone": "Europe/Berlin"
+  }
+  

@@ -1,0 +1,40 @@
+{
+  "name": "douglas-playwright-framework",
+  "version": "1.0.0",
+  "description": "Playwright TypeScript framework for Douglas website testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:parallel": "playwright test --project=chromium --project=edge",
+    "test:chrome": "playwright test --project=chromium",
+    "test:edge": "playwright test --project=edge",
+    "test:report": "playwright show-report",
+    "test:allure": "playwright test && npm run report:allure",
+    "report:allure": "npx allure-commandline generate allure-results --clean && npx allure-commandline open",
+    "lint": "eslint . --ext .ts",
+    "format": "prettier --write \"**/*.{ts,js,json,md}\""
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "e2e",
+    "testing"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "allure-commandline": "^2.36.0",
+    "allure-playwright": "^2.13.0",
+    "eslint": "^8.54.0",
+    "prettier": "^3.1.0",
+    "typescript": "^5.3.2"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
